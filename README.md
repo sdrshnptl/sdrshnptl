@@ -1,17 +1,17 @@
-<div align="center">
+<h1 align="center">Sudarshan Patil</h1>
 
-# Sudarshan Patil
+<p align="center"><strong>Embedded Developer &amp; Maker</strong> · Pune, India</p>
 
-**Embedded Developer & Maker** · Pune, India
+<p align="center">
+  <a href="https://sudarshanpatil.com"><img src="https://img.shields.io/badge/Website-sudarshanpatil.com-0b6bcb?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" alt="Website" /></a>
+  <a href="https://linkedin.com/in/sdrshnptl"><img src="https://img.shields.io/badge/LinkedIn-sdrshnptl-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/sdrshnptl"><img src="https://img.shields.io/badge/X-@sdrshnptl-000000?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X" /></a>
+  <a href="mailto:contact@sudarshanpatil.com"><img src="https://img.shields.io/badge/Email-contact@sudarshanpatil.com-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+</p>
 
-[![Website](https://img.shields.io/badge/Website-sudarshanpatil.com-0b6bcb?style=flat-square&logo=googlechrome&logoColor=white)](https://sudarshanpatil.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sdrshnptl-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sdrshnptl)
-[![X](https://img.shields.io/badge/X-@sdrshnptl-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/sdrshnptl)
-[![Email](https://img.shields.io/badge/Email-contact@sudarshanpatil.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@sudarshanpatil.com)
-
-![Profile views](https://komarev.com/ghpvc/?username=sdrshnptl&label=Profile%20views&color=0b6bcb&style=flat-square)
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sdrshnptl&amp;label=Profile%20views&amp;color=0b6bcb&amp;style=flat-square" alt="Profile views" />
+</p>
 
 ---
 
@@ -78,8 +78,4 @@ I build **embedded systems, IoT products, and industrial automation** — from f
 
 ---
 
-<div align="center">
-
-**Let's build something** · [sudarshanpatil.com](https://sudarshanpatil.com) · [contact@sudarshanpatil.com](mailto:contact@sudarshanpatil.com)
-
-</div>
+<p align="center"><strong>Let's build something</strong> · <a href="https://sudarshanpatil.com">sudarshanpatil.com</a> · <a href="mailto:contact@sudarshanpatil.com">contact@sudarshanpatil.com</a></p>
